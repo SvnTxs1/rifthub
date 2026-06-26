@@ -27,3 +27,22 @@ export type Tournament = {
   format: 'single' | 'double';
   type: 'solo' | 'team';
 };
+
+export type Profile = {
+  id: string;
+  auth_uid?: string;
+  email?: string;
+  username: string;
+  display_name?: string;
+  avatar_url?: string;
+  role: 'user' | 'organizer' | 'captain' | 'admin';
+  created_at: string;
+};
+
+export type TournamentSummary = {
+  id: string;
+  name: string;
+  slug: string;
+  start_at?: string;
+  entry_fee?: number;
+};
